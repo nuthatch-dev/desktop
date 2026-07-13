@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="ru.nuthatch.desktop.product.features.project.ui.ProjectDeleteController"
+            maxHeight="200" maxWidth="400"
+            styleClass="card">
+
+    <!-- HEADER: иконка + заголовок + описание -->
+    <HBox spacing="14" style="-fx-padding: 0 0 16 0;">
+
+        <!-- Иконка корзины в круге -->
+        <StackPane minWidth="40" minHeight="40" maxWidth="40" maxHeight="40"
+                   style="-fx-background-color: #FCEBEB; -fx-background-radius: 20;">
+            <Label text="🗑"
+                   style="-fx-font-size: 16px; -fx-padding: 0 0 1 0;"/>
+        </StackPane>
+
+        <VBox spacing="4" HBox.hgrow="ALWAYS">
+            <Label text="Удалить проект?"
+                   style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #111;"/>
+            <Label text="Проект и все связанные данные будут удалены безвозвратно."
+                   wrapText="true"
+                   style="-fx-font-size: 13px; -fx-text-fill: #555; -fx-line-spacing: 2;"/>
+        </VBox>
+
+    </HBox>
+
+    <!-- WARNING BANNER -->
+    <HBox spacing="8" alignment="CENTER_LEFT"
+          style="-fx-background-color: #FCEBEB;
+                 -fx-background-radius: 6;
+                 -fx-padding: 9 12 9 12;
+                 -fx-border-color: #F7C1C1;
+                 -fx-border-radius: 6;
+                 -fx-border-width: 0.5;">
+        <Label text="⚠"
+               style="-fx-font-size: 13px; -fx-text-fill: #A32D2D;"/>
+        <Label text="Это действие невозможно отменить"
+               style="-fx-font-size: 12px; -fx-text-fill: #A32D2D;"/>
+    </HBox>
+
+    <Separator style="-fx-padding: 16 0 0 0;"/>
+
+    <!-- ACTIONS -->
+    <HBox spacing="8" alignment="CENTER_RIGHT"
+          style="-fx-padding: 16 0 0 0;">
+
+        <Button text="Отмена"
+                onAction="#onCancel"
+                styleClass="btn"/>
+
+        <Button text="Удалить проект"
+                onAction="#onDelete"
+                styleClass="btn, btn-danger"/>
+    </HBox>
+</VBox>

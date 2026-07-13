@@ -1,0 +1,168 @@
+/* =============================================================
+   components.css — Clean modern light UI
+   ============================================================= */
+
+
+/* ─── ROOT ─────────────────────────────────────────────────── */
+
+.root {
+    -fx-background-color: -color-bg;
+    -fx-font-size: 13;
+    -fx-text-fill: -color-text;
+}
+
+
+/* ─── CARD ─────────────────────────────────────────────────── */
+
+.card {
+    -fx-background-color: -color-surface;
+    -fx-border-color: -color-border-light;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 12;
+    -fx-effect: dropshadow(gaussian, #00000012, 8, 0.1, 0, 2);
+}
+
+.card:hover {
+    -fx-effect: dropshadow(gaussian, #00000020, 12, 0.15, 0, 4);
+}
+
+
+/* ─── BUTTON ───────────────────────────────────────────────── */
+
+.btn {
+    -fx-background-color: -color-surface;
+    -fx-border-color: -color-border;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+
+    -fx-text-fill: -color-text;
+    -fx-padding: 6 14;
+    -fx-cursor: hand;
+}
+
+.btn:hover {
+    -fx-background-color: -color-surface-hover;
+}
+
+.btn:pressed {
+    -fx-background-color: -color-surface-2;
+}
+
+
+/* ─── PRIMARY BUTTON ───────────────────────────────────────── */
+
+.btn-primary {
+    -fx-background-color: -color-primary;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+}
+
+.btn-primary:hover {
+    -fx-background-color: -color-primary-hover;
+}
+
+.btn-primary:pressed {
+    -fx-background-color: -color-primary-pressed;
+}
+
+
+/* ─── WARNING BUTTON ───────────────────────────────────────── */
+
+.btn-warning {
+    -fx-background-color: -color-warning;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+}
+
+.btn-warning:hover {
+    -fx-background-color: -color-warning-hover;
+}
+
+
+/* ─── TEXT FIELD ───────────────────────────────────────────── */
+
+.text-field,
+.text-area {
+    -fx-background-color: -color-surface;
+    -fx-border-color: -color-border;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+
+    -fx-padding: 6 8;
+    -fx-text-fill: -color-text;
+}
+
+.text-field:hover {
+    -fx-border-color: -color-text-subtle;
+}
+
+.text-field:focused {
+    -fx-border-color: -color-primary;
+}
+
+
+/* ─── LIST / TABLE ─────────────────────────────────────────── */
+
+.list-view,
+.table-view {
+    -fx-background-color: -color-surface;
+    -fx-border-color: -color-border;
+    -fx-border-radius: 4;
+}
+
+.list-cell,
+.table-row-cell {
+    -fx-background-color: transparent;
+}
+
+.list-cell:hover,
+.table-row-cell:hover {
+    -fx-background-color: -color-primary-subtle;
+}
+
+.list-cell:selected,
+.table-row-cell:selected {
+    -fx-background-color: -color-primary;
+    -fx-text-fill: white;
+}
+
+
+/* ─── TAB PANE ─────────────────────────────────────────────── */
+
+.tab-pane .tab {
+    -fx-background-color: transparent;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: -color-surface;
+    -fx-border-color: transparent transparent -color-primary transparent;
+    -fx-border-width: 0 0 2 0;
+}
+
+
+/* ─── CHECKBOX ─────────────────────────────────────────────── */
+
+.check-box {
+    -fx-text-fill: -color-text;
+}
+
+.check-box:selected .box {
+    -fx-background-color: -color-primary;
+}
+
+
+/* ─── PROGRESS ─────────────────────────────────────────────── */
+
+.progress-bar > .bar {
+    -fx-background-color: -color-primary;
+}
+
+
+/* ─── TOOLTIP ─────────────────────────────────────────────── */
+
+.tooltip {
+    -fx-background-color: #2d3748;
+    -fx-text-fill: white;
+    -fx-padding: 5 8;
+}

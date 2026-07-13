@@ -1,0 +1,57 @@
+/* =============================================================
+   tokens.css — Light Theme (clean blue-gray + soft orange)
+   ============================================================= */
+
+.root {
+
+    /* ── Background ───────────────────────────────────────── */
+    -color-bg:            #F6F8FB;
+    -color-surface:       #FFFFFF;
+    -color-surface-2:     #F1F4F8;
+    -color-surface-hover: #E9EEF5;
+
+    /* ── Borders ─────────────────────────────────────────── */
+    -color-border:        #D6DEE8;
+    -color-border-light:  #E6ECF2;
+    -color-border-focus:  #5B8DD9;
+
+    /* ── Primary (blue-gray) ─────────────────────────────── */
+    -color-primary:         #5B8DD9;
+    -color-primary-hover:   #4A7CC7;
+    -color-primary-pressed: #3F6EB5;
+    -color-primary-subtle:  #E7F0FB;
+
+    /* ── Warning (soft orange) ───────────────────────────── */
+    -color-warning:         #E59A2E;
+    -color-warning-hover:   #D4881F;
+    -color-warning-pressed: #B87418;
+    -color-warning-subtle:  #FDF2E3;
+
+    /* ── Semantic ────────────────────────────────────────── */
+    -color-success:         #4C9A6A;
+    -color-success-hover:   #3E8458;
+    -color-success-pressed: #2F6B46;
+    -color-success-subtle:  #E8F4EC;
+
+    -color-danger:          #D05C4B;
+    -color-danger-hover:    #B94E3E;
+    -color-danger-pressed:  #9E4032;
+    -color-danger-subtle:   #FBECEA;
+
+    -color-info:            #4C8DAA;
+    -color-info-subtle:     #E6F2F7;
+
+    /* ── Text ────────────────────────────────────────────── */
+    -color-text:            #1E293B;
+    -color-text-muted:      #5B6B7C;
+    -color-text-subtle:     #8A97A6;
+    -color-text-inverse:    #FFFFFF;
+    -color-text-disabled:   #A0AEC0;
+
+    /*
+     NUMERIC REFERENCE:
+     spacing: 4 / 8 / 12 / 16 / 20 / 24 / 32
+     radius:  3 / 4 / 6 / 999
+     font:    11 / 12 / 13 / 14 / 16 / 20
+    */
+}

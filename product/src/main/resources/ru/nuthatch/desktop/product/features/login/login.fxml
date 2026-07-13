@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ru.nuthatch.desktop.product.features.login.ui.LoginController"
+      alignment="CENTER"
+      spacing="15"
+      prefWidth="600" prefHeight="400"
+      style="-fx-padding: 20;">
+
+    <Label text="Добро пожаловать в Nuthatch Desktop!" style="-fx-font-size: 18px;"/>
+    <Label text="Приложение для управления проектами и соединениями." wrapText="true"/>
+
+    <Button fx:id="loginButton" text="Войти" maxWidth="200" onAction="#onLoginClicked"/>
+    <Label fx:id="statusLabel" />
+    <Hyperlink fx:id="loginLink" visible="false"/>
+
+</VBox>

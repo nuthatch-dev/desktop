@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="ru.nuthatch.desktop.product.features.connections.ui.ConnectionSettingsController"
+            style="-fx-padding: 15;">
+
+    <!-- ===== Центр: форма ===== -->
+    <center>
+        <VBox spacing="15" prefWidth="420">
+
+            <GridPane hgap="10" vgap="10">
+                <columnConstraints>
+                    <ColumnConstraints halignment="RIGHT" minWidth="110"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+
+                <Label text="API settings" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Scheme:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="apiSchemeField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="API Host:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="apiHostField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                <Label text="Port:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <TextField fx:id="apiPortField" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                <Label text="Auth settings" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                <Label text="Scheme:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                <TextField fx:id="authSchemeField" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+                <Label text="Auth Host:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+                <TextField fx:id="authHostField" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+                <Label text="Port:" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+                <TextField fx:id="authPortField" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+
+                <Label text="Realm:" GridPane.rowIndex="8" GridPane.columnIndex="0"/>
+                <TextField fx:id="realmField" GridPane.rowIndex="8" GridPane.columnIndex="1"/>
+
+                <Label text="Client ID:" GridPane.rowIndex="9" GridPane.columnIndex="0"/>
+                <TextField fx:id="clientIdField" GridPane.rowIndex="9" GridPane.columnIndex="1"/>
+
+                <Label text="Scope:" GridPane.rowIndex="10" GridPane.columnIndex="0"/>
+                <TextField fx:id="scopeField" GridPane.rowIndex="10" GridPane.columnIndex="1"/>
+
+                <Label text="Redirect URI:" GridPane.rowIndex="11" GridPane.columnIndex="0"/>
+                <TextField fx:id="redirectUri" GridPane.rowIndex="11" GridPane.columnIndex="1"/>
+            </GridPane>
+
+        </VBox>
+    </center>
+
+    <!-- ===== Низ: кнопки ===== -->
+    <bottom>
+        <HBox spacing="10" alignment="CENTER_RIGHT" style="-fx-padding: 10;">
+            <Button text="Cancel" onAction="#onCancel"/>
+            <Button text="Save" onAction="#onSave" defaultButton="true"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: desktop-core
+
+  main:
+    web-application-type: none

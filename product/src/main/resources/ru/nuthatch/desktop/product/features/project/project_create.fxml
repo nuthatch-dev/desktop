@@ -1,0 +1,37 @@
+<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Button?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      spacing="10"
+      fx:controller="ru.nuthatch.desktop.product.features.project.ui.ProjectCreateController"
+      styleClass="card"
+      maxWidth="600" maxHeight="480">
+
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label fx:id="headerLabel" styleClass="card-header, card-title"/>
+
+    <TextField fx:id="nameField" promptText="Project name"/>
+    <TextField fx:id="addressField" promptText="Address"/>
+    <TextArea fx:id="characteristicsField" promptText="Characteristics"/>
+
+    <DatePicker fx:id="startDatePicker"/>
+    <DatePicker fx:id="endDatePicker"/>
+
+    <Label fx:id="errorLabel" style="-fx-text-fill: red;" />
+
+    <HBox spacing="10">
+        <Button text="Отмена" onAction="#onCancel"/>
+        <Button text="Сохранить" onAction="#onCreate"/>
+    </HBox>
+
+</VBox>

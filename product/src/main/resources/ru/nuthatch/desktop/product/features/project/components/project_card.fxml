@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<HBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:id="rootPane"
+      fx:controller="ru.nuthatch.desktop.product.features.project.ui.ProjectCardController"
+      styleClass="card"
+      spacing="12"
+      maxWidth="Infinity">
+
+    <padding>
+        <Insets top="12" right="12" bottom="12" left="12"/>
+    </padding>
+
+    <!-- Левая зона: контент -->
+    <VBox fx:id="contentBox" spacing="4" HBox.hgrow="ALWAYS">
+        <Label fx:id="nameLabel" styleClass="card-title"/>
+        <Label fx:id="addressLabel" />
+        <Label fx:id="characteristicsLabel" />
+        <Label fx:id="startDateLabel" />
+        <Label fx:id="endDateLabel" />
+    </VBox>
+
+    <!-- Правая зона: кнопки — место всегда зарезервировано, меняем только opacity -->
+    <VBox fx:id="actionsBox"
+          spacing="6"
+          alignment="CENTER"
+          opacity="0">
+        <Button fx:id="editBtn"   text="✏ Редактировать" styleClass="btn"/>
+        <Button fx:id="deleteBtn" text="🗑 Удалить" styleClass="btn, btn-danger"/>
+    </VBox>
+
+</HBox>
